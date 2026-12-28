@@ -13,7 +13,7 @@ steps:
   - --region=us-central1
   - --source=backend
   - --trigger-http
-  - --runtime=go125
+  - --runtime=go127
   - --entry-point=SendInvite
   - --gen2
   - --allow-unauthenticated
