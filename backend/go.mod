@@ -3,7 +3,7 @@ module github.com/mooseburgr/plex-utils
 go 1.25.4
 
 require (
-	github.com/GoogleCloudPlatform/functions-framework-go v1.9.2
+	github.com/GoogleCloudPlatform/functions-framework-go v1.9.3
 	github.com/gin-gonic/gin v1.12.0
 	github.com/go-co-op/gocron v1.37.0
 	github.com/jrudio/go-plex-client v0.0.0-20250127195314-943dc7a39f7c
