@@ -16,7 +16,7 @@ func Test_SendInvite(t *testing.T) {
 	}
 	w := httptest.NewRecorder()
 	r := httptest.NewRequest(http.MethodPost, "/",
-		strings.NewReader(`{"email": "joh08227@umn.edu"}`))
+		strings.NewReader(`{"email": "joh08227@alumni.umn.edu"}`))
 
 	SendInvite(w, r)
 
